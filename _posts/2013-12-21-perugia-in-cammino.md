@@ -1,8 +1,6 @@
 ---
-title: StoricOmnibus alla mostra "Perugia in cammino"
+title: "\"StoricOmnibus\" La storia continua"
 date: 2013-12-21
 immagine: /assets/foto/varie/news2.jpg
 ---
-Sabato 21 dicembre 2013 StoricOmnibus, con il **Fiat 418 AC**, è stata ospite della mostra fotografica **"Perugia in cammino"** a Palazzo della Penna, in via Podiani 11 a Perugia.
-
-[Scarica l'invito (PDF)](/assets/documenti/invito-perugia-in-cammino.pdf)
+Finalmente siamo tornati online dopo anni di assenza dal web... con la nostra associazione vogliamo mantenere vivo il ricordo del passato per far conoscere alle nuove generazioni l'evoluzione dei trasporti... aiutaci anche tu a raccontare la nostra storia...
