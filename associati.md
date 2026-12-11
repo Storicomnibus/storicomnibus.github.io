@@ -1,7 +1,7 @@
 ---
 title: Diventa socio
 permalink: /associati/
-immagine: /assets/foto/varie/festa2013.jpg
+immagine: /assets/foto/UNTITL_2.jpg
 ---
 Vuoi sostenere la nostra associazione? Ecco come fare.
 
